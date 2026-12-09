@@ -484,7 +484,7 @@
       if (modeLabel) modeLabel.textContent = '✨ 3D Points';
     }
   }
-  syncModeUI();
+  asciiMode = false
 
   function toggleMode() {
     asciiMode = !asciiMode;
