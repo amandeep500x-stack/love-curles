@@ -1,4 +1,4 @@
-(() => {
+(() => { 
   const TAU = Math.PI * 2;
   const cv = document.getElementById('gl');
   const asciiCv = document.getElementById('ascii');
@@ -484,7 +484,7 @@
       if (modeLabel) modeLabel.textContent = '✨ 3D Points';
     }
   }
-  asciiMode = false
+  syncModeUI();
 
   function toggleMode() {
     asciiMode = !asciiMode;
