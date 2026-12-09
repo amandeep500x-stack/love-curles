@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>New Tab — Living Lilies ASCII</title>
+<meta name="description" content="A generative 3D WebGL & Animated ASCII floral New Tab experience crafted with parametric curves, wind physics, and 3-axis gyroscopic kinematics by Gaurav Patil.">
+<meta name="author" content="Gaurav Patil">
+<link rel="icon" href="icons/icon-32.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<canvas id="ascii" aria-hidden="true"></canvas>
+
+
+
+<!-- Bottom Controls HUD -->
+<footer class="hud glass" id="hud">
+  <span><kbd>Drag / Tilt</kbd> Gyro</span>
+  <span>•</span>
+  <span><kbd>A</kbd> ASCII / 3D</span>
+  <span>•</span>
+  <span><kbd>C</kbd> Mood</span>
+  <span>•</span>
+  <span><kbd>R</kbd> Bloom</span>
+  <span>•</span>
+  <span><kbd>Space</kbd> Pause</span>
+  <span>•</span>
+  <span><kbd>S</kbd> Capture</span>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="lilies-engine.js"></script>
+<script src="newtab-ui.js"></script>
+</body>
+</html>
